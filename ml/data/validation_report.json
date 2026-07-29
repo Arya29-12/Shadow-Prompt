@@ -1,0 +1,12 @@
+{
+  "/tmp/broken_test.jsonl": {
+    "total_examples": 2,
+    "unknown_type": 1,
+    "empty_value": 0,
+    "unrecoverable_span": 0,
+    "span_drift_fixed": 4,
+    "trailing_punct_trimmed": 1,
+    "duplicate_span_dropped": 1,
+    "overlap_resolved": 1
+  }
+}
