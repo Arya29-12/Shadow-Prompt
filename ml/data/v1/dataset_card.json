@@ -1,0 +1,57 @@
+{
+  "version": "v1",
+  "source_file": "synthetic_dataset.clean.jsonl",
+  "content_hash": "5b722618284f",
+  "pre_balance_count": 200,
+  "post_balance_count": 301,
+  "examples_added_by_type": {
+    "API_KEY": 9,
+    "IP_ADDRESS": 11,
+    "DOB": 7,
+    "ADDRESS": 8,
+    "ORG_NAME": 16,
+    "STUDENT_ID": 3,
+    "CREDIT_CARD": 9,
+    "GOVT_ID": 14,
+    "LEGAL_CASE_NO": 5,
+    "MEDICAL_TERM": 19
+  },
+  "pre_balance_type_counts": {
+    "API_KEY": 18,
+    "IP_ADDRESS": 16,
+    "DOB": 20,
+    "ADDRESS": 19,
+    "ORG_NAME": 11,
+    "STUDENT_ID": 24,
+    "PERSON_NAME": 54,
+    "EMAIL": 50,
+    "PHONE": 30,
+    "CREDIT_CARD": 18,
+    "GOVT_ID": 13,
+    "LEGAL_CASE_NO": 22,
+    "MEDICAL_TERM": 8
+  },
+  "post_balance_type_counts": {
+    "API_KEY": 35,
+    "IP_ADDRESS": 33,
+    "DOB": 50,
+    "ADDRESS": 33,
+    "ORG_NAME": 28,
+    "STUDENT_ID": 43,
+    "PERSON_NAME": 78,
+    "EMAIL": 52,
+    "PHONE": 32,
+    "CREDIT_CARD": 27,
+    "GOVT_ID": 27,
+    "LEGAL_CASE_NO": 27,
+    "MEDICAL_TERM": 28
+  },
+  "split_sizes": {
+    "train": 203,
+    "val": 40,
+    "test": 58
+  },
+  "eval_holdout_size": 18,
+  "eval_holdout_source": "real_world_samples.clean.jsonl",
+  "note": "eval_holdout is human-labeled real-world data; never used in train/val/test."
+}
